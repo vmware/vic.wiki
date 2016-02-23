@@ -111,7 +111,39 @@ group info {
 
 ### disklib
 
-We should be able to avoid direct disklib access by using /sbin/vmkfstools, but still TDB.
+For any disk operations not available via vmomi, we should be able to avoid linking against disklib by using
+the vmkfstools cli.
+
+For the sidecar mechanism to store metadata, we can use the diskTool cli for now:
+
+``` text
+--sidecar <op,opParams>      : Perform Sidecar operations. Following are
+                               the supported operations
+                                1. create,key,size -> creates a sidecar
+                                   with key and size
+                                2. forcecreate,key,size -> opens if exist,
+                                   creates a new sidecar with key and size
+                                   otherwise.
+                                3. write,key,offset,<pattern:length> ->
+                                   writes pattern to sidecar with key at
+                                   offset/length
+                                4. writeString,key,offset,string ->
+                                   writes string to sidecar with key at
+                                   offset, fills with zeros after string end
+                                5. read,key,offset,<pattern:length> ->
+                                   read from sidecar with key at
+                                   offset/length and compare with pattern
+                                6. readString,key,offset,string ->
+                                   read string from sidecar with key at
+                                   offset and compare with string
+                                7. delete,key -> deletes the sidecar with key
+                                8. deleteall -> deletes all sidecar
+                                9. enum -> Enumerate all sidecars
+                               10. updateDDB -> Updates the sidecar names
+                                   in DDB based on the disk name.
+                               11. resize,key,size -> Truncates sidecar
+                                   to a given size.
+```
 
 ### vmomi
 
