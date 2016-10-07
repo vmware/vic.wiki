@@ -11,6 +11,7 @@ High level list of security related items and current status
 * Automated creation of RBAC constrained user for VCH operation
 * Automated application of RBAC constraints to provided VCH operations user
 * Throttling of vSphere control plane operations (DDoS potential)
+* Automated installation of persistent firewall rules
 
 ### Virtual Container Host
 * Authenticated access to vic-admin (logs and status, no control)
