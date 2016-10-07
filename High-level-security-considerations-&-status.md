@@ -1,20 +1,21 @@
 
-High level list of security related items and current status
+High level list of security related items and 
 
-## Integrated
+## Planned for release
 * Client authentication via client certificates (tlsverify)
 * Thumbprint validation of vSphere systems
+* Authenticated access to vic-admin (logs and status, no control)
+* Automated application of RBAC constraints to provided VCH operations user
 
 
-## Unavailable
+
+## Out of plan
 ### vSphere
 * Automated creation of RBAC constrained user for VCH operation
-* Automated application of RBAC constraints to provided VCH operations user
 * Throttling of vSphere control plane operations (DDoS potential)
 * Automated installation of persistent firewall rules
 
 ### Virtual Container Host
-* Authenticated access to vic-admin (logs and status, no control)
 * Certificate revocation
 * VCH credentials hidden from guest
 * Mutual authentication between containerVMs and VCH applianceVM on the management network
@@ -22,7 +23,7 @@ High level list of security related items and current status
 ### Registries
 * Custom Certificate Authority bundles for validating private registries
 * Image signature validation (JWS signature on images registry)
-* Registry white & black lists
+* Registry white & black lists for secure registries
 
 ### Network
 * Proxy support
