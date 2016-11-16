@@ -17,7 +17,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Datastore Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#datastore)|Andrew, Ian, Matthew A.|TBD|TBD|
 |[Networking Options](Networking Options)|Hasan, Mike|TBD|TBD|
 |[Appliance Deployment Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#deployment)|Emma, Andrew?|TBD|TBD|
-|[Advanced Security Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#adv-security)|Hasan, Mike|TBD|TBD|
+|[Advanced Security Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#adv-security)|George|TBD|TBD|
 |[Options for Specifying a Static IP Address for the Virtual Container Host Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#static-ip)|Hasan, Mike, Andrew?|TBD|TBD|
 |[Options for Configuring a Non-DHCP Network for Container Traffic](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#adv-container-net)|Hasan|TBD|TBD|
 |[Options to Configure Virtual Container Hosts to Use Proxy Servers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#proxy)|George|TBD|TBD|
