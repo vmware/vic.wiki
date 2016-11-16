@@ -26,6 +26,6 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Basic Deployment Examples](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#basic)|Emma|TBD|TBD|
 |[Networking Examples](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#networking)|Hasan, Mike|TBD|TBD|
 |[Specify One or More Volume Stores](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#volume-stores)|Matt. A.|TBD|TBD|
-|[Security Examples](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#security)|Dev|TBD|TBD|
+|[Security Examples](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#security)|George|TBD|TBD|
 |[Installing the vSphere Web Client Plug-in for vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/install_vic_plugin.md)|Josh K.|TBD|TBD|
 |[Troubleshooting vSphere Integrated Containers Engine Installation](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/troubleshoot_vic_install.md)|Everyone|TBD|TBD|
