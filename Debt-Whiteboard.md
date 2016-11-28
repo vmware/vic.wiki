@@ -18,6 +18,10 @@
 
 ### Tether:
 - Should be a complete rewrite in my opinion
+- Interfaces need to be cleaned up
+- Interface implementations are scattered across several files
+- Network configuration code is difficult to follow
+- Attach/serial code is difficult to follow; at the very least needs to be reorganized
 
 ### DHCP client: 
 - we should use an external well-tested library or command line tool, and deprecate our in-house client
