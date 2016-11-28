@@ -8,6 +8,7 @@
 ### Portlayer network component:
 - Most of the data structures need to be put behind interfaces
 - IPAM code needs to be simplified
+- The VCH shouldn't be used for PAT'ing containers
 
 ### Logging:
 - Not consistent at all across components; we need a logging package that will enforce one logging format across components
