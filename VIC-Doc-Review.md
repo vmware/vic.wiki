@@ -43,8 +43,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |**Section**|**Reviewers**|**Review Status**|**Comments Integrated?**|
 |---|---|---|---|
 |[Interoperability of vSphere Integrated Containers Engine with Other VMware Software](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/interop.md)|Mikkel, George|READY|TBD|
-|[Obtain vic-machine Version Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vic_machine_version.md)|Emma|READY|TBD|
-|[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma|READY|TBD|
+|[Obtain vic-machine Version Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vic_machine_version.md)|Emma, Cheng|READY|TBD|
+|[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma, Cheng|READY|TBD|
 |[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma|READY|TBD|
 |[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma|READY|TBD|
 |[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma|READY|TBD|
@@ -56,8 +56,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|READY|TBD|
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|READY|TBD|
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George|READY|TBD|
-|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|??|READY|TBD|
-|[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|??|READY|TBD|
+|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng|READY|TBD|
+|[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng|READY|TBD|
 |[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George|READY|TBD|
 
 # Developing Container Applications with vSphere Integrated Containers Engine  #
