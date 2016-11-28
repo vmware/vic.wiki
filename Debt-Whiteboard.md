@@ -17,7 +17,7 @@
 - trace.Operation needs to be re-evaluated; I am not sure we need to replace “context” across our APIs with it
 
 ### Tether:
-- Should be a complete rewrite in my opinion
+- Should be a complete rewrite in my opinion [hmahmood]
 - Interfaces need to be cleaned up
 - Interface implementations are scattered across several files
 - Network configuration code is difficult to follow
