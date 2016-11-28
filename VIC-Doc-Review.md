@@ -65,7 +65,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
 |[Overview of vSphere Integrated Containers Engine For Container Application Developers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/overview_of_vic_engine.md)|George, Ben|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc, Matt. A, Caglar|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc, Matt. A, Caglar|READY|[3353](https://github.com/vmware/vic/issues/3353)|
 |[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|READY|[3348](https://github.com/vmware/vic/issues/3348)|
