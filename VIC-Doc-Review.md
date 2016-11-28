@@ -56,9 +56,9 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zack|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zack|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zack|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zach|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 
 # Developing Container Applications with vSphere Integrated Containers Engine  #
 
