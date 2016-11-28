@@ -45,8 +45,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Interoperability of vSphere Integrated Containers Engine with Other VMware Software](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/interop.md)|Mikkel, George|READY|TBD|
 |[Obtain vic-machine Version Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vic_machine_version.md)|Emma, Cheng|READY|TBD|
 |[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma, Cheng|READY|TBD|
-|[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma, Cheng|READY|TBD|
-|[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma, Cheng|READY|TBD|
+|[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma|READY|TBD|
+|[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma|READY|TBD|
 |[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma|READY|TBD|
 |[VCH Delete Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/delete_vch_options.md)|Emma|READY|TBD|
 |[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George|READY|TBD|
