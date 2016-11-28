@@ -1,5 +1,8 @@
 ## A Whiteboard for collecting engineering debt. This will get translated into a prioritization effort. 
 
+### Portlayer
+- URGENTLY REQUIRES a document or a spec that defines methods, their arguments and expected return codes
+
 ### Portlayer exec component needs a complete rework
 - handle mechanism needs more thought; we currently don’t have a good way to persist handles across portlayer components
 - event handling is haphazard; needs to be more feature rich in terms of filtering events, as well as a cleanup of which events are handled where (there are places where we handle the same event more than once)
@@ -22,6 +25,7 @@
 - Interface implementations are scattered across several files
 - Network configuration code is difficult to follow
 - Attach/serial code is difficult to follow; at the very least needs to be reorganized
+- Needs to stop sharing the state and use alternatives (eg; channels)
 
 ### DHCP client: 
 - we should use an external well-tested library or command line tool, and deprecate our in-house client
