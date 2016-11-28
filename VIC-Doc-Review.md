@@ -6,7 +6,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |---|---|---|---|
 |[Overview](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/introduction.md)|George, Karthik|**NOT READY YET**|TBD|
 |[Networks Used by vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/networks.md)|Mike, Hasan|**NOT READY YET**|TBD|
-|[Download vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/download_vic_engine.md)|Karthik, Matt W.|READY|TBD|
+|[Download vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/download_vic_engine.md)|Karthik, Matt W.|READY|#3319
+|
 |[Contents of the vSphere Integrated Containers Engine Binaries](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/contents_of_vic_binaries.md)|George?|READY|TBD|
 |[Deploy VCHs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch.md)|George?|READY|TBD|
 |[Environment Prerequisites for vSphere Integrated Containers Engine Installation](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vic_installation_prereqs.md)|George, Mikkel, Mike?|READY|TBD|
