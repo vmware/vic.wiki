@@ -55,7 +55,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Find Container Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/container_portlet_ui.md)|Josh K.|READY|TBD|
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|READY|TBD|
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|READY|TBD|
-|[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George|READY|TBD|
+|[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|READY|TBD|
 |[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng|READY|TBD|
 |[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng|READY|TBD|
 |[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George|READY|TBD|
@@ -68,7 +68,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc|READY|TBD|
 |[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel|READY|TBD|
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|TBD|
-|[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Ian|READY|TBD|
+|[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Ian, Anchal|READY|TBD|
 |[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc|READY|TBD|
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|TBD|
 |[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|READY|TBD|
