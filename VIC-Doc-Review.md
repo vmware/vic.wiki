@@ -45,8 +45,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Interoperability of vSphere Integrated Containers Engine with Other VMware Software](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/interop.md)|Mikkel, George, Karthik, Murali|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Obtain vic-machine Version Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vic_machine_version.md)|Emma, Cheng|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma, Cheng, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma, Anchal|READY|[3341](https://github.com/vmware/vic/issues/3341)|
+|[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma, Anchal|READY|[3343](https://github.com/vmware/vic/issues/3343)|
 |[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[VCH Delete Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/delete_vch_options.md)|Emma, Anchal|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
