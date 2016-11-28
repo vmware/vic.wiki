@@ -31,8 +31,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Installing the vSphere Web Client Plug-in for vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/install_vic_plugin.md)|Josh K., Josh K.|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Resource Pool Creation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_resource_pool_error.md)|Emma|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Certificate Verification Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_thumbprint_error.md)|George|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Unknown or Non-Specified Argument Error or Incorrect User Name Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|Cheng|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Unknown or Non-Specified Argument Error or Incorrect User Name Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|Cheng|READY|[3322](https://github.com/vmware/vic/issues/3322)|
+|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[3323](https://github.com/vmware/vic/issues/3323)|
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
