@@ -31,3 +31,5 @@
 - Upgrade does not have metadata migration
 - cmd and lib are not properly separated. This causes certain steps like validation to occur in a non-ideal order.
 
+### i18N
+- Move all customer facing output into message catalogues. 
