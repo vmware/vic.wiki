@@ -29,3 +29,5 @@
 ### vic machine
 - Should separate standard output and log. Now standard output will show all log messages, especially some message printed out by common library is misleading for customer
 - Upgrade does not have metadata migration
+- cmd and lib are not properly separated. This causes certain steps like validation to occur in a non-ideal order.
+
