@@ -35,7 +35,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[3323](https://github.com/vmware/vic/issues/3323)|
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|READY|[3344](https://github.com/vmware/vic/issues/3344)|
 
 
 # vSphere Integrated Containers for vSphere Administrators  #
