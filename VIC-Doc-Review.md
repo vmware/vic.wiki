@@ -31,8 +31,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Installing the vSphere Web Client Plug-in for vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/install_vic_plugin.md)|Josh K.|READY|TBD|
 |[Resource Pool Creation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_resource_pool_error.md)|Emma|READY|TBD|
 |[Certificate Verification Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_thumbprint_error.md)|George|READY|TBD|
-|[Unknown or Non-Specified Argument Error or Incorrect User Name Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|???|READY|TBD|
-|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|??|READY|TBD|
+|[Unknown or Non-Specified Argument Error or Incorrect User Name Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|Cheng|READY|TBD|
+|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|TBD|
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|READY|TBD|
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|READY|TBD|
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George|READY|TBD|
