@@ -1,1 +1,0 @@
-vic machine print log details to standard output
