@@ -16,7 +16,7 @@
 ### Logging:
 - Not consistent at all across components; we need a logging package that will enforce one logging format across components
 - Multiline logging is not supported, leading to stack traces in logs that are difficult to read
-- Use of trace.Operation instead of context.Context in API signatures; the only advantage I see right now are the logging functions, but then how do functions that don't currently use Context or Operation log? The trace.Operation object is useful, but I am not sure it needs to so visible in our APIs.
+- Use of trace.Operation instead of context.Context in API signatures; the only advantage I see right now are the logging functions, but then how do functions that don't currently use Context or Operation log? The trace.Operation object is useful, and it should be retained, but I am not sure it needs to so visible in our APIs
 
 ### Tether:
 - Should be a complete rewrite in my opinion [hmahmood]
