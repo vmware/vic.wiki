@@ -28,13 +28,13 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Networking Examples](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#networking)|Hasan, Mike, Andrew|READY|[3334](https://github.com/vmware/vic/issues/3334)|
 |[Specify One or More Volume Stores](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#volume-stores)|Matt. A., Faiyaz|READY|[3347](https://github.com/vmware/vic/issues/3347)|
 |[Security Examples](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_examples.md#security)|George|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Installing the vSphere Web Client Plug-in for vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/install_vic_plugin.md)|Josh K., Josh K.|READY|[3349](https://github.com/vmware/vic/issues/3349)|
+|[Installing the vSphere Web Client Plug-in for vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/install_vic_plugin.md)|Josh K., Josh K.|DONE|[3349](https://github.com/vmware/vic/issues/3349)|
 |[Resource Pool Creation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_resource_pool_error.md)|Emma|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Certificate Verification Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_thumbprint_error.md)|George, Vlad|READY, Vlad: DONE|[3319](https://github.com/vmware/vic/issues/3319)|YES for Vlad.
 |[VCH Deployment Fails with Missing Common Name Error Even When TLS Options Are Specified Correctly](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|Cheng|DONE|[3322](https://github.com/vmware/vic/issues/3322)|YES
 |[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[3323](https://github.com/vmware/vic/issues/3323)|
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|READY|[3352](https://github.com/vmware/vic/issues/3352)|
+|[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|READY|[3344](https://github.com/vmware/vic/issues/3344)|
 
 
@@ -51,8 +51,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[VCH Delete Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/delete_vch_options.md)|Emma, Anchal|READY|[3346](https://github.com/vmware/vic/issues/3346)|
 |[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Find VCH Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_portlet_ui.md)|Josh K., Josh K.|READY|[3350](https://github.com/vmware/vic/issues/3350)|
-|[Find Container Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/container_portlet_ui.md)|Josh K., Josh K.|READY|[3351](https://github.com/vmware/vic/issues/3351)|
+|[Find VCH Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_portlet_ui.md)|Josh K., Josh K.|DONE|[3350](https://github.com/vmware/vic/issues/3350)|
+|[Find Container Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/container_portlet_ui.md)|Josh K., Josh K.|DONE|[3351](https://github.com/vmware/vic/issues/3351)|
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|READY|[3355](https://github.com/vmware/vic/issues/3355)|
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|READY|[3356](https://github.com/vmware/vic/issues/3356)|
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|George: TBD, Anchal: DONE, Sophie: DONE|[3357](https://github.com/vmware/vic/issues/3357)|YES For Sophie, Anchal
