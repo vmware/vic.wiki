@@ -49,8 +49,8 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma, Anchal|READY|[3343](https://github.com/vmware/vic/issues/3343)|
 |[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma, Anchal|READY|[3342](https://github.com/vmware/vic/issues/3342)|
 |[VCH Delete Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/delete_vch_options.md)|Emma, Anchal|READY|[3346](https://github.com/vmware/vic/issues/3346)|
-|[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|READY|[3371](https://github.com/vmware/vic/issues/3371)|
+|[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|READY|[3372](https://github.com/vmware/vic/issues/3372)|
 |[Find VCH Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_portlet_ui.md)|Josh K., Josh K.|DONE|[3350](https://github.com/vmware/vic/issues/3350)|
 |[Find Container Information in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/container_portlet_ui.md)|Josh K., Josh K.|DONE|[3351](https://github.com/vmware/vic/issues/3351)|
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|READY|[3355](https://github.com/vmware/vic/issues/3355)|
