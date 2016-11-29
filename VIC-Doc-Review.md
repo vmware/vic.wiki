@@ -42,7 +42,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
-|[Interoperability of vSphere Integrated Containers Engine with Other VMware Software](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/interop.md)|Mikkel, George, Karthik, Murali|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Interoperability of vSphere Integrated Containers Engine with Other VMware Software](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/interop.md)|Mikkel, George, Karthik, Murali|READY|[3379](https://github.com/vmware/vic/issues/3379)|
 |[Obtain vic-machine Version Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vic_machine_version.md)|Emma, Cheng, Anchal|READY|[3358](https://github.com/vmware/vic/issues/3358)|
 |[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma, Cheng, Anchal|READY|[3359](https://github.com/vmware/vic/issues/3359)|
 |[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma, Anchal|READY|[3341](https://github.com/vmware/vic/issues/3341)|
