@@ -4,7 +4,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
-|[Overview](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/introduction.md)|George, Ben, Karthik|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Overview](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/introduction.md)|George, Ben, Karthik|**NOT READY YET**|[3403](https://github.com/vmware/vic/issues/3403)|
 |[Networks Used by vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/networks.md)|Mike, Hasan|**NOT READY YET**|[3326](https://github.com/vmware/vic/issues/3326)|
 |[Download vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/download_vic_engine.md)|Karthik, Matt W.|Karthik: TBD, Matt: DONE|[3320](https://github.com/vmware/vic/issues/3320)|YES for Matt
 |[Contents of the vSphere Integrated Containers Engine Binaries](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/contents_of_vic_binaries.md)|George, Andrew|George: TBD, Andrew: DONE|[3328](https://github.com/vmware/vic/issues/3328)|YES for Andrew
