@@ -4,7 +4,8 @@
 - URGENTLY REQUIRES a document or a spec that defines methods, their arguments and expected return codes
 
 ### Portlayer exec component needs a complete rework
-- handle mechanism needs more thought; we currently don’t have a good way to persist handles across portlayer components
+- don’t have a good way to persist handles across portlayer components
+- some handle operations (like network bind container) are executed immediately and not after Commit is called
 - event handling is haphazard; needs to be more feature rich in terms of filtering events, as well as a cleanup of which events are handled where (there are places where we handle the same event more than once)
 - hard to add more event handling for OOB operations, and hard to integrate with vm register/unregister events. 
 
