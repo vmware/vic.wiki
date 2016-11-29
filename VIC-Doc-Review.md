@@ -58,7 +58,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|George: TBD, Anchal: DONE, Sophie: DONE|[3357](https://github.com/vmware/vic/issues/3357)|YES For Sophie, Anchal
 |[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|READY|[3324](https://github.com/vmware/vic/issues/3324)|
 |[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zach|READY|[3325](https://github.com/vmware/vic/issues/3325)|
-|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|READY|[3375](https://github.com/vmware/vic/issues/3375)|
 
 # Developing Container Applications with vSphere Integrated Containers Engine  #
 
