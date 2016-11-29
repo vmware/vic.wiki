@@ -69,7 +69,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|READY|[3348](https://github.com/vmware/vic/issues/3348)|
-|[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc, Mikkel, Murali|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc, Mikkel, Murali|READY|[3363](https://github.com/vmware/vic/issues/xxx)|
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 
