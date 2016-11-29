@@ -65,11 +65,11 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
 |[Overview of vSphere Integrated Containers Engine For Container Application Developers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/overview_of_vic_engine.md)|George, Ben|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc, Matt. A, Caglar|READY|[3353](https://github.com/vmware/vic/issues/3353)|
-|[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|READY|[3381](https://github.com/vmware/vic/issues/3381)|
+|[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc, Matt. A, Caglar|Loc: DONE|[3353](https://github.com/vmware/vic/issues/3353)|
+|[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|Loc: DONE|[3381](https://github.com/vmware/vic/issues/3381)|
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|READY|[3348](https://github.com/vmware/vic/issues/3348)|
-|[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc, Mikkel, Murali|READY|[3363](https://github.com/vmware/vic/issues/3363)|
+|[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc, Mikkel, Murali|Loc: DONE|[3363](https://github.com/vmware/vic/issues/3363)|
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 
