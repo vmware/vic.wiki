@@ -35,7 +35,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[3323](https://github.com/vmware/vic/issues/3323)|
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|READY|[3399](https://github.com/vmware/vic/issues/3399)|
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|
-|[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|READY|[3344](https://github.com/vmware/vic/issues/3344)|
+|[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|George: DONE Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
 
 
 # vSphere Integrated Containers for vSphere Administrators  #
@@ -71,7 +71,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|Matt: DONE, Faiyaz: DONE, Anchal: DONE, Zach: TBD, Clint: DONE|[3348](https://github.com/vmware/vic/issues/3348)|YES for Matt, Anchal, Faiyaz, Clint. Needs another pass, as changes were extensive.
 |[Using Insecure Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_insecure_registries_with_vic.md)|George, Loc, Mikkel, Murali|Loc: DONE|[3363](https://github.com/vmware/vic/issues/3363)|
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|George: DONE, Mikkel: TBD|[3344](https://github.com/vmware/vic/issues/3344)|YES for George
 
 # vSphere Integrated Containers Security  #
 
