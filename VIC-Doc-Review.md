@@ -77,4 +77,4 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
-|[vSphere Integrated Containers Engine Security Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_security/security_reference.md)|George, Doug, Ramone de Sival (sp?)|READY (awaiting RBAC)|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[vSphere Integrated Containers Engine Security Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_security/security_reference.md)|George, Doug, Ramone de Sival (sp?)|READY (awaiting RBAC)|[3404](https://github.com/vmware/vic/issues/3404)|
