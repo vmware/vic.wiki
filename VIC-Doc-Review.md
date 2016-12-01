@@ -32,7 +32,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Resource Pool Creation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_resource_pool_error.md)|Emma|READY|[3390](https://github.com/vmware/vic/issues/3390)|
 |[Certificate Verification Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_thumbprint_error.md)|George, Vlad|George: DONE, Vlad: DONE|[3319](https://github.com/vmware/vic/issues/3319)|YES
 |[VCH Deployment Fails with Missing Common Name Error Even When TLS Options Are Specified Correctly](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cli_argument_error.md)|Cheng|DONE|[3322](https://github.com/vmware/vic/issues/3322)|YES
-|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|READY|[3323](https://github.com/vmware/vic/issues/3323)|
+|[Firewall Validation Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_firewall_error.md)|Cheng|DONE|[3323](https://github.com/vmware/vic/issues/3323)|YES
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|DONE|[3399](https://github.com/vmware/vic/issues/3399)|YES
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|YES
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|George: DONE Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
