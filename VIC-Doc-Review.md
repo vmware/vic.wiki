@@ -56,7 +56,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|Sophie: DONE, Anchal: DONE, Ian: TBD|[3355](https://github.com/vmware/vic/issues/3355)|YES for Sophie, Anchal
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|Sophie: DONE, Anchal: DONE|[3356](https://github.com/vmware/vic/issues/3356)|YES
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|George: TBD, Anchal: DONE, Sophie: DONE|[3357](https://github.com/vmware/vic/issues/3357)|YES For Sophie, Anchal
-|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|READY|[3324](https://github.com/vmware/vic/issues/3324)|
+|[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|Cheng:DONE, Zach:TBD|[3324](https://github.com/vmware/vic/issues/3324)|YES, but change to inspect?
 |[Deleting or Inspecting a VCH Fails with a Resource Pool Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zach|READY|[3325](https://github.com/vmware/vic/issues/3325)|
 |[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|READY|[3375](https://github.com/vmware/vic/issues/3375)|
 
