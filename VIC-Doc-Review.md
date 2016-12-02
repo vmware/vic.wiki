@@ -47,7 +47,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Common vic-machine Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/common_vic_options.md)|Emma, Cheng, Anchal|Emma:DONE , Cheng:DONE, Anchal:DONE|[3359](https://github.com/vmware/vic/issues/3359)|YES
 |[List VCHs and Obtain Their IDs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/list_vch.md)|Emma, Anchal, Ian|Emma:DONE, Anchal:DONE, Ian:TBD|[3341](https://github.com/vmware/vic/issues/3341)|YES for Emma, Anchal
 |[Obtain VCH Information](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/inspect_vch.md)|Emma, Anchal, Ian|Ian:TBD, Emma:DONE, Anchal:DONE|[3343](https://github.com/vmware/vic/issues/3343)|YES for Emma, Anchal
-|[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma, Anchal, Ian|READY|[3342](https://github.com/vmware/vic/issues/3342)|
+|[Delete a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/remove_vch.md)|Emma, Anchal, Ian|Emma:DONE, Anchal:DONE, Ian:TBD|[3342](https://github.com/vmware/vic/issues/3342)|YES for Emma, Anchal
 |[VCH Delete Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/delete_vch_options.md)|Emma, Anchal, Ian|Emma:DONE,Anchal:DONE, Ian:TBD|[3346](https://github.com/vmware/vic/issues/3346)|YES for Emma, Anchal
 |[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|READY|[3371](https://github.com/vmware/vic/issues/3371)|
 |[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|READY|[3372](https://github.com/vmware/vic/issues/3372)|
