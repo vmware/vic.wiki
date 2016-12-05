@@ -71,7 +71,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|Loc:DONE, Mikkel:DONE, George:TBD, Ben:TBD|[3381](https://github.com/vmware/vic/issues/3381)|YES for Loc and Mikkel. Needs a second pass.
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|Matt: DONE, Faiyaz: DONE, Anchal: DONE, Zach: TBD, Clint: DONE|[3348](https://github.com/vmware/vic/issues/3348)|YES
-|[Using Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_registries_with_vic.md)|George, Loc, Mikkel, Murali|Loc: DONE, Geiorge: DONE, Mikkel:TBD, Murali:TBD|[3363](https://github.com/vmware/vic/issues/3363)|YES for George and Loc. Needs another pass.
+|[Using Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_registries_with_vic.md)|George, Loc, Mikkel, Murali|Loc: DONE, George: DONE, Mikkel:TBD, Murali:TBD|[3363](https://github.com/vmware/vic/issues/3363)|YES for George and Loc. Needs another pass.
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|George: DONE, Mikkel: TBD|[3344](https://github.com/vmware/vic/issues/3344)|YES for George
 
@@ -79,4 +79,4 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
-|[vSphere Integrated Containers Engine Security Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_security/security_reference.md)|George, Doug, Ramone de Sival (sp?)|George: IN PROGRESS, Doug: DONE, Ramone: TBD|[3404](https://github.com/vmware/vic/issues/3404)|Yes|
+|[vSphere Integrated Containers Engine Security Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_security/security_reference.md)|George, Doug, Ramone de Sival (sp?)|George: IN PROGRESS, Doug: DONE, Ramone: TBD|[3404](https://github.com/vmware/vic/issues/3404)|Yes, for George|
