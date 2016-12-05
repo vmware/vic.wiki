@@ -13,6 +13,7 @@
 - Most of the data structures need to be put behind interfaces
 - IPAM code needs to be simplified
 - The VCH shouldn't be used for PAT'ing containers
+- Change interface-by-slot to interface-by-label so we can have more than 3 NICs
 
 ### Logging:
 - Not consistent at all across components; we need a logging package that will enforce one logging format across components
@@ -34,6 +35,11 @@
 - Should separate standard output and log. Now standard output will show all log messages, especially some message printed out by common library is misleading for customer
 - Upgrade does not have metadata migration
 - cmd and lib are not properly separated. This causes certain steps like validation to occur in a non-ideal order.
+
+
+### Port forwarding
+- Should leverage sudoers (at a minimum) so that the personality can run as non-root
+- Should allow us to use standard port on ESX, not 2377 (otherwise we have issues with custom VIBs, ESX stateless firewall, etc).
 
 ### i18N
 - Move all customer facing output into message catalogues. 
