@@ -66,7 +66,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
-|[Overview of vSphere Integrated Containers Engine For Container Application Developers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/overview_of_vic_engine.md)|George, Ben|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
+|[Overview of vSphere Integrated Containers Engine For Container Application Developers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/overview_of_vic_engine.md)|George, Ben, Mike, Clint|READY|[3403](https://github.com/vmware/vic/issues/3403)|
 |[Supported Docker Commands](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_operations.md)|Loc, Matt. A, Caglar|Loc:DONE, Matt:DONE, Caglar:DONE|[3353](https://github.com/vmware/vic/issues/3353)|YES. Needs a second pass after Git merge catastrophe (fixed, but needs verification).
 |[Use and Limitations of Containers in vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/container_limitations.md)|Loc, George, Mikkel, Ben|Loc:DONE, Mikkel:DONE, George:TBD, Ben:TBD|[3381](https://github.com/vmware/vic/issues/3381)|YES for Loc and Mikkel. Needs a second pass.
 |[Obtain a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/obtain_vch.md)|George, Ben|READY|[1234](https://github.com/vmware/vic/issues/xxx)|
