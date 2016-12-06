@@ -60,7 +60,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|George:DONE, Vlad:DONE|[3372](https://github.com/vmware/vic/issues/3372)|YES
 |[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|Cheng:DONE, Zach:TBD|[3324](https://github.com/vmware/vic/issues/3324)|DELETED TOPIC
 |[Deleting or Inspecting a VCH Fails with a Not a VCH Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zach|Cheng:DONE, Zach:DONE|[3325](https://github.com/vmware/vic/issues/3325)|YES
-|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|READY|[3375](https://github.com/vmware/vic/issues/3375)|
+|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|Zach: DONE, George:TBD|[3375](https://github.com/vmware/vic/issues/3375)|YES for Zach.
 
 # Developing Container Applications with vSphere Integrated Containers Engine  #
 
