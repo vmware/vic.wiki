@@ -73,7 +73,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Using Volumes with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_volumes_with_vic.md)|Matt A., Faiyaz, Anchal, Zach, Clint|Matt: DONE, Faiyaz: DONE, Anchal: DONE, Zach: TBD, Clint: DONE|[3348](https://github.com/vmware/vic/issues/3348)|YES
 |[Using Private Registry Servers with vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_registries_with_vic.md)|George, Loc, Mikkel, Murali|Loc: DONE, George: DONE, Mikkel:TBD, Murali:TBD|[3363](https://github.com/vmware/vic/issues/3363)|YES for George and Loc. Needs another pass.
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
-|[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Mikkel|George: DONE, Mikkel: TBD|[3344](https://github.com/vmware/vic/issues/3344)|YES for George
+|[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Matt W.|George: DONE, Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
 
 # vSphere Integrated Containers Security  #
 
