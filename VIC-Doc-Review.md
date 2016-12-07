@@ -36,7 +36,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Certificate cname Mismatch](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_cname_mismatch.md)|George|DONE|[3399](https://github.com/vmware/vic/issues/3399)|YES
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|YES
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|George: DONE Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
-(https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_vic_with_harbor.md)|Loc||[3466](https://github.com/vmware/vic/issues/3466)|
+(https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_vic_with_harbor.md)|Loc||[3466](https://github.com/vmware/vic/issues/3466)|?
 
 
 # vSphere Integrated Containers for vSphere Administrators  #
