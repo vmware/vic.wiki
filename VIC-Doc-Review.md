@@ -11,7 +11,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Deploy VCHs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch.md)|George, Mikkel, Emma|George: DONE, Mikkel: DONE, EMMA: DONE|[3340](https://github.com/vmware/vic/issues/3340)|YES
 |[Environment Prerequisites for vSphere Integrated Containers Engine Installation](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vic_installation_prereqs.md)|George, Mikkel, Mike|Mike: DONE, George: DONE, Mikkel: DONE|[3382](https://github.com/vmware/vic/issues/3382)|YES
 |[Basic Deploy a VCH to an ESXi Host with No vCenter Server](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_esxi.md)|Karthik, Emma, Mikkel|Karthik: DONE, Mikkel: DONE, Emma: DONE|[3354](https://github.com/vmware/vic/issues/3354)|YES
-|[Deploy a VCH to a Basic vCenter Server Cluster](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_harbor.md)|Loc|In Progress|[3467](https://github.com/vmware/vic/issues/3567)|NOT YET
+|[Deploy a VCH to a Basic vCenter Server Cluster](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_harbor.md)|Loc|DONE|[3467](https://github.com/vmware/vic/issues/3567)|NOT YET
 |[Deploy a VCH with vSphere Integrated Containers Registry (Harbor)](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_vcenter.md)|Karthik, Emma, Mikkel|Karthik: DONE, Mikkel: DONE, Emma: DONE|[3361](https://github.com/vmware/vic/issues/3361)|YES
 |[Verify the Deployment of a VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/verify_vch_deployment.md)|Karthik, Emma, Mikkel|Karthik: TBD, Emma: DONE, Mikkel:DONE|[3364](https://github.com/vmware/vic/issues/3364)|YES
 |[vSphere Target Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/vch_installer_options.md#vsphere)|Emma, Andrew, Mikkel, Everyone|Emma: DONE, Andrew: DONE, Mikkel: DONE|[3330](https://github.com/vmware/vic/issues/3330)|YES
@@ -38,7 +38,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|YES
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|George: DONE Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
 |[Use VIC with Harbor](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_vic_with_harbor.md)|Loc|DONE|[3466](https://github.com/vmware/vic/issues/3466)|?
-|[Deploy a VCH with Harbor](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_harbor.md)|Loc|DONE|[3467](https://github.com/vmware/vic/issues/3467)|?
+
 
 # vSphere Integrated Containers for vSphere Administrators  #
 
