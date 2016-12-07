@@ -37,7 +37,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Plug-In Does Not Appear in the vSphere Web Client](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_ui_not_appearing.md)|Josh K.|DONE|[3352](https://github.com/vmware/vic/issues/3352)|YES
 |[Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/ts_docker_version_error.md)|George, Matt W.|George: DONE Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
 |[Use VIC with Harbor](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/using_vic_with_harbor.md)|Loc||[3466](https://github.com/vmware/vic/issues/3466)|?
-
+|[Deploy a VCH with Harbor](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch_harbor.md)|Loc||[3467](https://github.com/vmware/vic/issues/3467)|?
 
 # vSphere Integrated Containers for vSphere Administrators  #
 
@@ -76,6 +76,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Network Port Use Cases](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/network_use_cases.md)|Hasan, Mike|**NOT READY YET**|[1234](https://github.com/vmware/vic/issues/xxx)|
 |[Creating a Containerized Application with vSphere Integrated Containers Engine](https://github.com/stuclem/vic/blob/master/doc/user_doc/vic_app_dev/creating_multitier_app_with_vic.md)|Cheng, Loc|Cheng:DONE, Loc:TBD|[831](https://github.com/vmware/vic/issues/831)|YES for Cheng
 |[Docker Commands Fail with a Docker API Version Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_app_dev/ts_docker_version_error.md)|George, Matt W.|George: DONE, Matt: DONE|[3344](https://github.com/vmware/vic/issues/3344)|YES
+
 
 # vSphere Integrated Containers Security  #
 
