@@ -54,13 +54,13 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |[Access the VCH Administration Portal](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/access_vicadmin.md)|Sophie, Ian, Anchal|Sophie: DONE, Anchal: DONE, Ian: DONE|[3355](https://github.com/vmware/vic/issues/3355)|YES
 |[VCH Status Reference](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vicadmin_status_ref.md)|Sophie, Anchal|Sophie: DONE, Anchal: DONE|[3356](https://github.com/vmware/vic/issues/3356)|YES
 |[Access Log Bundles](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/log_bundles.md)|Sophie, George, Anchal|George: DONE, Anchal: DONE, Sophie: DONE|[3357](https://github.com/vmware/vic/issues/3357)|YES
-|[Debugging the VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_shell_access.md)|George, Vlad|George:DONE, Vlad:DONE|[3371](https://github.com/vmware/vic/issues/3371)|YES, needs another pass.
-|[Enable shell access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_shell_access.md)|George, Vlad|George:DONE, Vlad:DONE|[3371](https://github.com/vmware/vic/issues/3371)|YES, needs another pass.
+|[Debugging the VCH](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_shell_access.md)|George, Vlad|George:DONE, Vlad:DONE|[3371](https://github.com/vmware/vic/issues/3371)|YES
+|[Enable shell access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_shell_access.md)|George, Vlad|George:DONE, Vlad:DONE|[3371](https://github.com/vmware/vic/issues/3371)|YES
 |[Authorize SSH Access to the VCH Endpoint VM](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/vch_ssh_access.md)|George, Vlad|George:DONE, Vlad:DONE|[3371](https://github.com/vmware/vic/issues/3371)|YES
 |[VCH Debug Options](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/debug_vch_options.md)|George, Vlad|George:DONE, Vlad:DONE|[3372](https://github.com/vmware/vic/issues/3372)|YES
 |[Running vic-machine ls on an ESXi Host Fails with an Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_ls_error.md)|Cheng, Zach|Cheng:DONE, Zach:TBD|[3324](https://github.com/vmware/vic/issues/3324)|DELETED TOPIC
 |[Deleting or Inspecting a VCH Fails with a Not a VCH Error](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_delete_inspect_error.md)|Cheng, Zach|Cheng:DONE, Zach:DONE|[3325](https://github.com/vmware/vic/issues/3325)|YES
-|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|Zach: DONE, George:TBD|[3375](https://github.com/vmware/vic/issues/3375)|YES for Zach.
+|[Connections Fail with Certificate Errors when Using Full TLS Authentication with Trusted Certificates](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_admin/ts_clock_skew.md)|George, Zach|Zach: DONE|[3375](https://github.com/vmware/vic/issues/3375)|YES
 
 # Developing Container Applications with vSphere Integrated Containers Engine  #
 
