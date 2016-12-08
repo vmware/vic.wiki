@@ -5,7 +5,7 @@ Here are the doc review assignments for vSphere Integrated Containers docs for 0
 |**Section**|**Reviewers**|**Review Status**|**Issue Number**|**Comments Integrated?**|
 |---|---|---|---|---|
 |[Overview](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/introduction.md)|George, Ben, Karthik, Clint|George:DONE, Ben:DONE, Karthik:TBD, Clint:DONE|[3403](https://github.com/vmware/vic/issues/3403), [3383](https://github.com/vmware/vic/issues/3383)|YES
-|[Networks Used by vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/networks.md)|Mike, Hasan|READY YET|[3326](https://github.com/vmware/vic/issues/3326)|
+|[Networks Used by vSphere Integrated Containers Engine](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/networks.md)|Mike, Hasan, George|Mike:DONE, Hasan:DONE, George:DONE|[3326](https://github.com/vmware/vic/issues/3326)|YES
 |[Download vSphere Integrated Containers](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/download_vic.md)|Karthik, Matt W., Henry|Karthik: DONE, Matt: DONE, Henry: TBD|[3320](https://github.com/vmware/vic/issues/3320)|YES Added Harbor, so needs another pass.
 |[Contents of the vSphere Integrated Containers Engine Binaries](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/contents_of_vic_binaries.md)|George, Andrew|George: DONE, Andrew: DONE|[3328](https://github.com/vmware/vic/issues/3328)|YES
 |[Deploy VCHs](https://github.com/vmware/vic/blob/master/doc/user_doc/vic_installation/deploy_vch.md)|George, Mikkel, Emma|George: DONE, Mikkel: DONE, EMMA: DONE|[3340](https://github.com/vmware/vic/issues/3340)|YES
