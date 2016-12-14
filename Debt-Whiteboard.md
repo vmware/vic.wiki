@@ -43,3 +43,8 @@
 
 ### i18N
 - Move all customer facing output into message catalogues. 
+
+### imagec
+- make image IDs and digests consistent with docker
+  - Add support for schema v2 manifests
+  - Leave empty layer diff IDs out of image metadata and do not show their progress output on pull
