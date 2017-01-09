@@ -54,6 +54,6 @@
 - We need to discuss the way we transition from state to state. 
 ```
                 oldState := container.SetState(StateFixing)
-		defer container.SetState(oldState)
+		        defer container.SetState(oldState)
 ```
 This displays our vulnerability to race conditions with regards to state changes. 
