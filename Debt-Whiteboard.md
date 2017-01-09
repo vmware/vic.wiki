@@ -50,4 +50,10 @@
   - Leave empty layer diff IDs out of image metadata and do not show their progress output on pull
 
 ###Container Lifecycle###
-- We should draw out an architecture diagram of the different possible states and state transitions for the life of a container. This will allow us to handle or add states in the future if needed, as well as make sure we are handling state transitions appropriately. 
+- We should draw out an architecture diagram of the different possible states and state transitions for the life of a container. This will allow us to handle or add states in the future if needed, as well as make sure we are handling state transitions appropriately.
+- We need to discuss the way we transition from state to state. 
+```
+                oldState := container.SetState(StateFixing)
+		defer container.SetState(oldState)
+```
+This displays our vulnerability to race conditions with regards to state changes. 
