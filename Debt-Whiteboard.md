@@ -48,3 +48,6 @@
 - make image IDs and digests consistent with docker
   - Add support for schema v2 manifests
   - Leave empty layer diff IDs out of image metadata and do not show their progress output on pull
+
+###Container Lifecycle###
+- We should draw out an architecture diagram of the different possible states and state transitions for the life of a container. This will allow us to handle or add states in the future if needed, as well as make sure we are handling state transitions appropriately. 
